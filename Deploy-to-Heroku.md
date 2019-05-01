@@ -4,7 +4,7 @@ _This assumes you already have a Heroku account and the Heroku CLI already insta
 
 1. Login to Heroku and create a new app.
 
-2. Clone this repo, edit `config.js` to contain your bot token and discord channel id
+2. Clone this repo, edit `config.js` to contain your bot token and discord channel id ([detailed here](https://github.com/PTRFRLL/dinnerbot#getting-started))
 
 3. In the root of the project, create a file named `Procfile` and add this to it `worker: node app.js`
 
